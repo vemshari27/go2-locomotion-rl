@@ -5,14 +5,18 @@ A custom gymnasium environment for training quadruped locomotion using reinforce
 There are two MJCF models provided for the Go1 robot. One tuned for position control with a proportional controller, and one model which directly takes in torque values for end-to-end training.
 
 ### Trained Model with Motor Torque Actions
-<video src="recordings/torque_ctrl_5mill_iter_model_2024-04-16_10-11-57.mp4" width="600" controls>
-  Your browser does not support the video tag.
-</video>
+
+
+https://github.com/user-attachments/assets/9a8e3a32-0628-4f81-b0b6-a6758511f63d
+
+
 
 ### Trained Model with Position Actions and a Proportional Controller
-<video src="recordings/position_ctrl_30mill_iter_model_2024-04-15_02-41.mp4" width="600" controls>
-  Your browser does not support the video tag.
-</video>
+
+
+https://github.com/user-attachments/assets/99d98d0f-367c-4739-804a-07a777ff32b9
+
+
 
 ## Setup
 ```bash
